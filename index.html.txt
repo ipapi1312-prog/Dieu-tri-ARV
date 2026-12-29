@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tra cứu Phác đồ Điều trị ARV - Trạm Y tế Phường Bình Lợi Trung</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #0b1120;
+      color: #f1f5f9;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Custom scrollbar tối giản */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-sky-500/30 selection:text-sky-200">
+  <!-- Thanh điều hướng cố định trên cùng -->
+  <nav class="sticky top-0 z-40 border-b border-slate-800/90 bg-slate-950/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-4xl items-center justify-between gap-3 px-4 py-3">
+      <div class="flex items-center gap-3">
+        <!-- Logo Trạm Y tế Phường Bình Lợi Trung -->
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white p-0.5 shadow-sm ring-2 ring-sky-500/40">
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="Logo Trạm Y tế Phường Bình Lợi Trung"
+            class="h-full w-full rounded-full object-contain"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div style="display:none;" class="h-full w-full items-center justify-center rounded-full bg-sky-500/15 text-sky-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M2 12h20" />
+            </svg>
+          </div>
+        </div>
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-wide text-sky-400 sm:text-sm">TRẠM Y TẾ PHƯỜNG BÌNH LỢI TRUNG</div>
+          <div class="text-[11px] font-medium text-slate-300 sm:text-xs">ARV Lâm Sàng • QĐ 5968/QĐ-BYT</div>
+        </div>
+      </div>
+
+      <!-- Nút chia sẻ link trang -->
+      <button
+        id="shareLinkBtn"
+        type="button"
+        class="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800/90 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:border-sky-500/50 hover:bg-slate-800 hover:text-sky-300 active:scale-95"
+        title="Sao chép liên kết trang này để gửi cho đồng nghiệp"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+        </svg>
+        <span id="shareLinkText">Chia sẻ link</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Nội dung chính -->
+  <main class="mx-auto max-w-4xl px-4 pb-16 pt-5">
+    <!-- 1. Header & Cảnh báo y khoa -->
+    <header class="mb-5 rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-lg sm:p-6">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-center">
+        <div class="flex-1">
+          <div class="mb-1.5 inline-flex flex-wrap items-center gap-1.5 rounded-full bg-sky-500/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-sky-400 ring-1 ring-sky-500/25">
+            <span>TRẠM Y TẾ PHƯỜNG BÌNH LỢI TRUNG</span>
+            <span>•</span>
+            <span>QĐ 5968/QĐ-BYT</span>
+          </div>
+          <h1 class="text-xl font-extrabold tracking-tight text-white sm:text-2xl">
+            Tra cứu Phác đồ Điều trị ARV - QĐ 5968/QĐ-BYT
+          </h1>
+          <p class="mt-1.5 text-xs leading-relaxed text-slate-400 sm:text-sm">
+            Căn cứ <strong class="text-slate-200">Quyết định số 5968/QĐ-BYT ngày 31/12/2021</strong> của Bộ trưởng Bộ Y tế về việc ban hành <em>Hướng dẫn Điều trị và Chăm sóc HIV/AIDS</em>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Hộp lưu ý -->
+      <div class="mt-4 rounded-xl border-l-4 border-amber-400 bg-amber-500/10 p-3.5 text-xs leading-relaxed text-amber-100 sm:text-sm">
+        <span class="font-bold text-amber-300">Lưu ý chuyên môn:</span> Tài liệu tham khảo lâm sàng dành cho nhân viên y tế, không thay thế chỉ định trực tiếp của bác sĩ chuyên khoa. Cần đánh giá tuân thủ điều trị và theo dõi tải lượng HIV định kỳ.
+      </div>
+
+      <!-- Hộp cảnh báo đỏ -->
+      <div class="mt-3 rounded-xl border-l-4 border-rose-500 bg-rose-500/15 p-3.5 text-xs leading-relaxed text-rose-100 sm:text-sm">
+        <span class="font-bold text-rose-300">Cảnh báo thất bại điều trị:</span> Nếu tải lượng HIV <strong class="text-white">&ge; 1.000 bản sao/ml</strong> sau ít nhất 6 tháng điều trị ARV (đã tư vấn tăng cường tuân thủ tốt 3 tháng), cần xét nghiệm tải lượng HIV lần 2 để khẳng định thất bại về vi rút học và chuyển phác đồ bậc 2.
+      </div>
+    </header>
+
+    <!-- 2. Công cụ Tra cứu nhanh tương tác -->
+    <section class="mb-6 rounded-2xl border border-slate-800 bg-slate-900/95 p-4 shadow-lg sm:p-6" aria-label="Công cụ tra cứu nhanh tình huống">
+      <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold text-white sm:text-lg">Tra cứu nhanh theo tình huống lâm sàng</h2>
+          <p class="text-xs text-slate-400">Chọn tình huống để xem ngay phác đồ chuẩn &amp; sao chép vào hồ sơ bệnh án</p>
+        </div>
+      </div>
+
+      <!-- Các nút tình huống -->
+      <div id="scenarioButtons" class="mb-4 flex flex-wrap gap-2">
+        <button type="button" data-key="bac1" class="scenario-btn active rounded-xl border border-sky-400 bg-sky-500 px-3.5 py-2.5 text-left text-xs font-bold text-slate-950 shadow-sm transition sm:text-sm">
+          1. Khởi trị Bậc 1
+        </button>
+        <button type="button" data-key="lao" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          2. Đồng nhiễm Lao (TB/HIV)
+        </button>
+        <button type="button" data-key="mang_thai" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          3. Phụ nữ mang thai
+        </button>
+        <button type="button" data-key="than_hbv" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          4. Suy thận / Viêm gan B
+        </button>
+        <button type="button" data-key="bac2" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          5. Thất bại Bậc 1 &rarr; Bậc 2
+        </button>
+        <button type="button" data-key="bac3" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          6. Thất bại Bậc 2 &rarr; Bậc 3
+        </button>
+        <button type="button" data-key="pep" class="scenario-btn rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2.5 text-left text-xs font-medium text-slate-200 transition hover:border-sky-500/50 sm:text-sm">
+          7. Dự phòng PEP &amp; Cửa sổ
+        </button>
+      </div>
+
+      <!-- Khung hiển thị kết quả tình huống -->
+      <div class="rounded-xl border border-slate-700/80 bg-slate-950/90 p-4 sm:p-5">
+        <div class="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <span id="scenarioBadge" class="inline-block rounded-md bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-400">Ưu tiên hàng đầu</span>
+            <h3 id="scenarioTitle" class="mt-1 text-sm font-bold text-sky-300 sm:text-base"></h3>
+          </div>
+          <button
+            id="copyRegimenBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950 shadow transition hover:bg-emerald-400 active:scale-95 sm:text-sm"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copyRegimenText">Sao chép phác đồ</span>
+          </button>
+        </div>
+        <div id="scenarioContent" class="space-y-2.5 text-xs leading-relaxed text-slate-200 sm:text-sm"></div>
+      </div>
+    </section>
+
+    <!-- 3. Thanh tìm kiếm / lọc từ khóa nhanh -->
+    <div class="mb-5">
+      <div class="relative">
+        <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </span>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Tìm nhanh thuốc, liều lượng, tình huống (vd: DTG, Rifampicin, eGFR, LPV/r, PEP, 1000)..."
+          class="w-full rounded-2xl border border-slate-700 bg-slate-900 py-3 pl-10 pr-20 text-xs text-slate-100 placeholder-slate-400 shadow-sm outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 sm:text-sm"
+        />
+        <button
+          id="clearSearchBtn"
+          type="button"
+          class="hidden absolute inset-y-1.5 right-2 rounded-xl bg-slate-800 px-3 text-xs font-semibold text-slate-300 hover:bg-slate-700"
+        >
+          Xóa
+        </button>
+      </div>
+      <div id="searchStatus" class="mt-2 hidden text-xs text-slate-400"></div>
+    </div>
+
+    <!-- Danh sách các mục nội dung chi tiết -->
+    <div id="sectionsContainer" class="space-y-5">
+      <!-- MỤC 1 -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">1</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Nguyên tắc &amp; Xét nghiệm trước khởi trị ARV (QĐ 5968/QĐ-BYT)</h2>
+        </div>
+
+        <div class="space-y-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <p class="font-semibold text-sky-300">Nguyên tắc điều trị ngay (Test &amp; Treat):</p>
+            <p class="mt-1">Điều trị ARV ngay cho tất cả người nhiễm HIV sau khi có kết quả xét nghiệm khẳng định nhiễm HIV dương tính, <strong class="text-white">không phụ thuộc số lượng tế bào CD4 và giai đoạn lâm sàng</strong> (trừ trường hợp cần trì hoãn ngắn do lao màng não hoặc viêm màng não do nấm Cryptococcus).</p>
+          </div>
+
+          <div>
+            <h3 class="mb-1.5 font-bold text-slate-100">Xét nghiệm &amp; Đánh giá trước khi bắt đầu ARV:</h3>
+            <ul class="list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Khẳng định HIV:</strong> Kết quả xét nghiệm khẳng định HIV dương tính theo quy định của Bộ Y tế (3 test nhanh khác nguyên lý/sinh phẩm hoặc sinh phẩm ELISA/Ag-Ab theo chiến lược xét nghiệm).</li>
+              <li><strong class="text-white">Xét nghiệm nền tảng:</strong> Đếm tế bào <strong class="text-sky-300">CD4</strong>, <strong class="text-sky-300">Tải lượng HIV</strong> (nếu có điều kiện — <em>không trì hoãn khởi trị ARV để chờ kết quả CD4 hoặc tải lượng HIV</em>).</li>
+              <li><strong class="text-white">Chức năng cơ quan &amp; Đồng nhiễm:</strong>
+                <ul class="mt-1 list-circle space-y-1 pl-5 text-slate-300">
+                  <li><strong>Creatinin huyết thanh &amp; tính eGFR</strong> (bắt buộc trước khi dùng TDF).</li>
+                  <li><strong>Men gan ALT/AST</strong>, <strong>HBsAg</strong> (viêm gan B), <strong>Anti-HCV</strong> (viêm gan C).</li>
+                  <li><strong>Công thức máu (Hb, bạch cầu):</strong> Bắt buộc nếu dự kiến dùng phác đồ có AZT.</li>
+                  <li><strong>Test thai:</strong> Cho phụ nữ trong độ tuổi sinh đẻ.</li>
+                </ul>
+              </li>
+              <li><strong class="text-white">Sàng lọc bệnh lao (4 triệu chứng):</strong> Hỏi sàng lọc <em>ho, sốt, sụt cân, ra mồ hôi đêm</em> ở mỗi lần khám. Nếu không có cả 4 triệu chứng &rarr; chỉ định điều trị lao tiềm ẩn (TPT) sau khi loại trừ chống chỉ định; nếu có &ge; 1 triệu chứng &rarr; làm Xpert MTB/RIF, X-quang phổi để chẩn đoán/loại trừ lao hoạt động.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- MỤC 2 -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">2</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Chi tiết Phác đồ Bậc 1 &amp; Xử trí tình huống đặc biệt</h2>
+        </div>
+
+        <div class="space-y-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
+          <!-- Bậc 1 người lớn -->
+          <div class="rounded-xl border border-emerald-500/25 bg-emerald-500/5 p-3.5">
+            <h3 class="font-bold text-emerald-300">A. Người lớn &amp; Vị thành niên (&ge; 10 tuổi và cân nặng &ge; 30 kg)</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li>
+                <strong class="text-white">Phác đồ ưu tiên:</strong> <span class="rounded bg-emerald-500/20 px-1.5 py-0.5 font-mono font-bold text-emerald-300">TDF (300mg) + 3TC (300mg) + DTG (50mg)</span>
+                <br />Cách dùng: 1 viên phối hợp (TLD) x 1 lần/ngày, uống lúc đói hoặc no đều được. <em>Lưu ý tương tác hấp thu:</em> Không uống cùng lúc với thuốc kháng acid chứa Nhôm/Magie, chế phẩm bổ sung Sắt, Canxi hoặc đa vi chất chứa cation hóa trị 2 — uống DTG cách ít nhất <strong>2 giờ trước</strong> hoặc <strong>6 giờ sau</strong> các thuốc này.
+              </li>
+              <li>
+                <strong class="text-white">Phác đồ thay thế:</strong>
+                <ul class="mt-1 list-disc space-y-1 pl-5">
+                  <li><strong class="text-slate-100">TDF + 3TC + EFV 400mg:</strong> 1 viên/ngày, uống buổi tối trước khi đi ngủ lúc đói.</li>
+                  <li><strong class="text-slate-100">ABC + 3TC + DTG:</strong> Khi chống chỉ định TDF (suy thận eGFR &lt; 50 ml/phút hoặc loãng xương nặng).</li>
+                  <li><strong class="text-slate-100">AZT + 3TC + DTG:</strong> Khi chống chỉ định TDF và không sẵn có ABC (cần theo dõi Hb chặt chẽ).</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Đồng nhiễm Lao -->
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-sky-300">B. Đồng nhiễm Lao (TB/HIV) đang dùng Rifampicin</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Phác đồ ưu tiên:</strong> <span class="font-mono font-semibold text-sky-300">TDF + 3TC + DTG (50mg x 2 lần/ngày)</span> — Bổ sung thêm 1 viên DTG 50mg uống cách 12 giờ so với viên TLD trong suốt thời gian điều trị Rifampicin và tiếp tục thêm <strong>2 tuần sau khi ngừng Rifampicin</strong>.</li>
+              <li><strong class="text-white">Phác đồ thay thế:</strong> <span class="font-mono font-semibold text-slate-200">TDF + 3TC + EFV (600mg x 1 lần/ngày)</span> — Không cần chỉnh liều EFV.</li>
+              <li><strong class="text-white">Thời điểm khởi trị ARV:</strong> Bắt đầu ARV trong vòng <strong>2 tuần đầu</strong> sau khi khởi trị lao (với mọi mức CD4). Riêng <strong>lao màng não</strong> cần trì hoãn ARV <strong>4–8 tuần</strong> để giảm nguy cơ hội chứng phục hồi miễn dịch (IRIS) nặng đe dọa tính mạng.</li>
+            </ul>
+          </div>
+
+          <!-- Phụ nữ mang thai -->
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-sky-300">C. Phụ nữ mang thai &amp; Phụ nữ trong độ tuổi sinh đẻ</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li>Khởi trị ARV ngay cho tất cả phụ nữ mang thai nhiễm HIV <strong class="text-white">không phụ thuộc tuổi thai và số lượng CD4</strong> để dự phòng lây truyền HIV từ mẹ sang con (PMTCT).</li>
+              <li><strong class="text-white">Phác đồ ưu tiên:</strong> <span class="font-mono font-semibold text-sky-300">TDF + 3TC + DTG (50mg x 1 lần/ngày)</span>. Theo QĐ 5968/QĐ-BYT, DTG là lựa chọn ưu tiên hàng đầu cho cả phụ nữ mang thai và phụ nữ độ tuổi sinh đẻ sau khi được tư vấn đầy đủ về lợi ích và nguy cơ.</li>
+              <li><strong class="text-white">Phác đồ thay thế:</strong> <span class="font-mono font-semibold text-slate-200">TDF + 3TC + EFV (400mg hoặc 600mg)</span>.</li>
+            </ul>
+          </div>
+
+          <!-- Suy thận & HBV -->
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-sky-300">D. Suy thận &amp; Đồng nhiễm Viêm gan B (HBV)</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Suy thận (eGFR &lt; 50 ml/phút):</strong> Tránh dùng TDF; chuyển sang <span class="font-mono font-semibold text-sky-300">ABC + 3TC + DTG</span> và <strong class="text-amber-300">chỉnh liều 3TC</strong> theo mức lọc cầu thận:
+                <ul class="mt-1 list-disc space-y-1 pl-5 text-slate-300">
+                  <li><strong>eGFR 30 – 49 ml/phút:</strong> 3TC 150mg x 1 lần/ngày.</li>
+                  <li><strong>eGFR 15 – 29 ml/phút:</strong> 3TC 150mg ngày đầu, sau đó 100mg x 1 lần/ngày.</li>
+                  <li><strong>eGFR 5 – 14 ml/phút:</strong> 3TC 150mg ngày đầu, sau đó 50mg x 1 lần/ngày.</li>
+                  <li><strong>eGFR &lt; 5 ml/phút hoặc lọc máu:</strong> 3TC 50mg ngày đầu, sau đó 25mg x 1 lần/ngày (uống sau lọc máu).</li>
+                </ul>
+              </li>
+              <li><strong class="text-white">Đồng nhiễm HIV/HBV (HBsAg+):</strong> Bắt buộc dùng phác đồ có cả <strong class="text-white">TDF + 3TC (hoặc FTC)</strong> để điều trị đồng thời HBV. Nếu suy thận nặng bắt buộc ngừng TDF để chuyển sang <code class="text-sky-300">ABC + 3TC + DTG</code>, phải phối hợp thêm <strong class="text-amber-300">Entecavir</strong> (chỉnh liều theo eGFR) nhằm tránh bùng phát viêm gan B cấp nặng.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- MỤC 3 -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">3</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Theo dõi đáp ứng điều trị &amp; Tác dụng phụ thường gặp</h2>
+        </div>
+
+        <div class="space-y-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+          <div>
+            <h3 class="mb-1.5 font-bold text-slate-100">Lịch tái khám &amp; Mốc xét nghiệm định kỳ:</h3>
+            <ul class="list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Lịch tái khám lâm sàng:</strong> Tuần 2, Tháng 1, Tháng 2, Tháng 3 sau khởi trị; sau đó mỗi 3 tháng (hoặc cấp thuốc 3–6 tháng nếu người bệnh ổn định, tuân thủ tốt, tải lượng HIV &lt; 50 bản sao/ml).</li>
+              <li><strong class="text-white">Xét nghiệm Tải lượng HIV (Viral Load):</strong>
+                <ul class="mt-1 list-disc space-y-1 pl-5">
+                  <li><strong>Lần 1:</strong> Sau <strong>6 tháng</strong> điều trị ARV.</li>
+                  <li><strong>Lần 2:</strong> Sau <strong>12 tháng</strong> điều trị ARV, sau đó định kỳ mỗi <strong>12 tháng/lần</strong>.</li>
+                  <li><strong>Ngưỡng ức chế vi rút:</strong> &lt; 1.000 bản sao/ml.</li>
+                  <li><strong>Ngưỡng không phát hiện:</strong> <span class="font-semibold text-emerald-400">&lt; 50 bản sao/ml</span> — Đạt nguyên tắc <strong class="text-emerald-300">K=K (U=U)</strong>: Không phát hiện = Không lây truyền HIV qua đường tình dục.</li>
+                </ul>
+              </li>
+              <li><strong class="text-white">Xét nghiệm an toàn thuốc:</strong>
+                <ul class="mt-1 list-disc space-y-1 pl-5">
+                  <li><strong>Dùng TDF:</strong> Creatinin/eGFR mỗi 6–12 tháng (hoặc sớm hơn nếu có bệnh thận, đái tháo đường, tăng huyết áp).</li>
+                  <li><strong>Dùng AZT:</strong> Công thức máu (Hb) tại tuần 4, tuần 8, tuần 12 và mỗi 6 tháng.</li>
+                  <li><strong>Dùng LPV/r hoặc ATV/r:</strong> ALT/AST, lipid máu, đường huyết mỗi 6–12 tháng.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="mb-1 font-bold text-slate-100">Tác dụng không mong muốn thường gặp:</h3>
+            <ul class="list-disc space-y-1 pl-5">
+              <li><strong class="text-white">DTG:</strong> Mất ngủ (khuyên uống buổi sáng), đau đầu, rối loạn tiêu hóa nhẹ trong vài tuần đầu, tăng cân.</li>
+              <li><strong class="text-white">TDF:</strong> Độc tính trên ống thận (tăng creatinin, hội chứng Fanconi), giảm mật độ xương.</li>
+              <li><strong class="text-white">EFV:</strong> Chóng mặt, ác mộng, rối loạn giấc ngủ/tâm thần kinh 2–4 tuần đầu, phát ban da, tăng men gan.</li>
+              <li><strong class="text-white">AZT:</strong> Thiếu máu, giảm bạch cầu trung tính, buồn nôn, đau cơ, loạn dưỡng mỡ.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- MỤC 4 -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">4</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Tiêu chuẩn Thất bại điều trị &amp; Phác đồ Bậc 2, Bậc 3</h2>
+        </div>
+
+        <div class="space-y-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+          <div>
+            <h3 class="mb-1.5 font-bold text-rose-300">Tiêu chuẩn chẩn đoán thất bại điều trị (sau ít nhất 6 tháng dùng ARV):</h3>
+            <ol class="list-decimal space-y-1.5 pl-5">
+              <li><strong class="text-white">Thất bại về vi rút học (tiêu chuẩn quyết định):</strong> Tải lượng HIV <strong class="text-rose-300">&ge; 1.000 bản sao/ml</strong> ở 2 lần xét nghiệm liên tiếp cách nhau 3 tháng, trong đó người bệnh đã được tư vấn tăng cường tuân thủ điều trị tốt giữa 2 lần xét nghiệm.</li>
+              <li><strong class="text-white">Thất bại về miễn dịch:</strong> Số lượng CD4 giảm xuống bằng hoặc thấp hơn mức trước điều trị, hoặc giảm &gt; 50% so với đỉnh cao nhất, hoặc duy trì &lt; 100 tế bào/mm³ sau 12 tháng (cần khẳng định bằng tải lượng HIV trước khi đổi phác đồ).</li>
+              <li><strong class="text-white">Thất bại về lâm sàng:</strong> Xuất hiện mới hoặc tái phát các bệnh lý lâm sàng giai đoạn 4 (loại trừ hội chứng phục hồi miễn dịch IRIS).</li>
+            </ol>
+          </div>
+
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-sky-300">Phác đồ Bậc 2 (QĐ 5968/QĐ-BYT):</h3>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5">
+              <li><strong class="text-white">Nếu thất bại phác đồ bậc 1 có DTG (TDF + 3TC + DTG):</strong>
+                <br />Chuyển sang <span class="font-mono font-semibold text-sky-300">AZT + 3TC + LPV/r (400/100mg x 2 lần/ngày)</span> hoặc <span class="font-mono font-semibold text-sky-300">AZT + 3TC + ATV/r (300/100mg x 1 lần/ngày)</span>.
+                <br /><em class="text-slate-400">(Nếu chống chỉ định/không dung nạp AZT: dùng TDF + 3TC + LPV/r hoặc ATV/r).</em>
+              </li>
+              <li><strong class="text-white">Nếu thất bại phác đồ bậc 1 có NNRTI (TDF + 3TC + EFV):</strong>
+                <br />Ưu tiên chuyển sang <span class="font-mono font-semibold text-emerald-300">AZT + 3TC + DTG (50mg x 1 lần/ngày)</span>; hoặc thay thế bằng <span class="font-mono font-semibold text-slate-200">AZT + 3TC + LPV/r (hoặc ATV/r)</span>.
+              </li>
+              <li><strong class="text-amber-300">Lưu ý nhóm PI/r:</strong> LPV/r và ATV/r đều uống <strong>cùng thức ăn</strong>; ATV/r gây tăng bilirubin gián tiếp (vàng da lành tính) và chống chỉ định dùng chung với thuốc ức chế bơm proton (PPI) liều cao.</li>
+            </ul>
+          </div>
+
+          <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-3.5">
+            <h3 class="font-bold text-amber-300">Phác đồ Bậc 3 (Khi thất bại phác đồ bậc 2):</h3>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+              <li><strong class="text-white">Phác đồ:</strong> <span class="font-mono font-semibold text-amber-300">DRV/r (600/100mg x 2 lần/ngày) + DTG (50mg x 2 lần/ngày) + 1–2 NRTI còn nhạy cảm</span> (dựa trên kết quả xét nghiệm kiểu gen kháng thuốc HIV).</li>
+              <li><strong class="text-white">Bắt buộc:</strong> Hội chẩn Hội đồng chuyên môn / chuyên gia điều trị HIV tuyến trên trước khi chỉ định.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- MỤC 5: Bảng tổng hợp tra cứu nhanh -->
+      <article class="searchable-card rounded-2xl border border-slate-800 bg-slate-900/90 p-4 shadow-md sm:p-6">
+        <div class="mb-3 flex items-center gap-2.5">
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-xs font-extrabold text-sky-400">5</span>
+          <h2 class="text-base font-bold text-white sm:text-lg">Bảng tổng hợp tra cứu nhanh theo QĐ 5968/QĐ-BYT</h2>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-800">
+          <table class="w-full min-w-[680px] border-collapse text-left text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-slate-800 bg-slate-950 text-slate-200">
+                <th class="px-3.5 py-3 font-bold">Tình huống</th>
+                <th class="px-3.5 py-3 font-bold">Phác đồ ưu tiên</th>
+                <th class="px-3.5 py-3 font-bold">Phác đồ thay thế</th>
+                <th class="px-3.5 py-3 font-bold">Xét nghiệm &amp; Lưu ý chính</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800 bg-slate-900/50 text-slate-300">
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Khởi trị Bậc 1<br /><span class="text-xs font-normal text-slate-400">(Người lớn &ge; 30kg)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-emerald-400">TDF + 3TC + DTG<br /><span class="font-sans text-xs font-normal text-slate-400">(1 viên TLD/ngày)</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">TDF + 3TC + EFV 400<br />ABC + 3TC + DTG<br />AZT + 3TC + DTG</td>
+                <td class="px-3.5 py-3 text-xs">CD4, VL, Creatinin/eGFR, ALT, HBsAg, test thai. DTG cách Al/Mg/Fe/Ca 2h trước hoặc 6h sau.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Đồng nhiễm Lao<br /><span class="text-xs font-normal text-slate-400">(Dùng Rifampicin)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-sky-300">TDF + 3TC + DTG<br /><span class="font-sans text-xs font-normal text-amber-300">(DTG 50mg x 2 lần/ngày)</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">TDF + 3TC + EFV 600mg<br /><span class="font-sans text-slate-400">(1 lần/ngày)</span></td>
+                <td class="px-3.5 py-3 text-xs">Khởi trị ARV trong 2 tuần đầu điều trị lao (lao màng não trì hoãn 4–8 tuần). Tiếp tục DTG 2 lần/ngày thêm 2 tuần sau khi hết Rifampicin.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Phụ nữ mang thai / Sinh đẻ</td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-emerald-400">TDF + 3TC + DTG<br /><span class="font-sans text-xs font-normal text-slate-400">(50mg x 1 lần/ngày)</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">TDF + 3TC + EFV<br /><span class="font-sans text-slate-400">(400mg hoặc 600mg)</span></td>
+                <td class="px-3.5 py-3 text-xs">Khởi trị ngay không phụ thuộc tuổi thai và CD4. Tư vấn đầy đủ cho phụ nữ độ tuổi sinh đẻ.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Suy thận<br /><span class="text-xs font-normal text-slate-400">(eGFR &lt; 50 ml/phút)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-sky-300">ABC + 3TC + DTG</td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">AZT + 3TC + DTG</td>
+                <td class="px-3.5 py-3 text-xs">Ngừng TDF; chỉnh liều 3TC theo eGFR. Nếu đồng nhiễm HBV (HBsAg+), phải thêm Entecavir chỉnh liều.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Thất bại Bậc 1<br /><span class="text-xs font-normal text-slate-400">(VL &ge; 1.000 x 2 lần)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-amber-300">AZT + 3TC + LPV/r<br /><span class="font-sans text-xs font-normal text-slate-300">hoặc AZT + 3TC + ATV/r</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">AZT + 3TC + DTG<br /><span class="font-sans text-slate-400">(Nếu bậc 1 dùng EFV)</span></td>
+                <td class="px-3.5 py-3 text-xs">Tư vấn tuân thủ 3 tháng trước khi khẳng định thất bại. LPV/r và ATV/r uống cùng thức ăn.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Thất bại Bậc 2<br /><span class="text-xs font-normal text-slate-400">(Kháng đa thuốc)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-rose-300">DRV/r + DTG + 1–2 NRTI</td>
+                <td class="px-3.5 py-3 text-xs text-slate-400">Theo kiểu gen kháng thuốc</td>
+                <td class="px-3.5 py-3 text-xs">DRV/r 600/100mg x 2 lần/ngày + DTG 50mg x 2 lần/ngày. Bắt buộc hội chẩn chuyên gia.</td>
+              </tr>
+              <tr class="hover:bg-slate-800/40">
+                <td class="px-3.5 py-3 font-semibold text-white">Dự phòng PEP<br /><span class="text-xs font-normal text-slate-400">(Sau phơi nhiễm &le; 72h)</span></td>
+                <td class="px-3.5 py-3 font-mono font-semibold text-emerald-400">TDF + 3TC + DTG<br /><span class="font-sans text-xs font-normal text-slate-400">(Uống đủ 28 ngày)</span></td>
+                <td class="px-3.5 py-3 font-mono text-xs text-slate-200">TDF + 3TC + LPV/r<br />hoặc TDF + 3TC + RAL</td>
+                <td class="px-3.5 py-3 text-xs">Dùng càng sớm càng tốt (tốt nhất 2–6h đầu, không quá 72h). XN HIV tại 0, 1 và 3 tháng.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </div>
+
+    <!-- Chân trang đơn vị -->
+    <footer class="mt-8 rounded-2xl border border-slate-800/80 bg-slate-900/50 p-4 text-center text-xs leading-relaxed text-slate-400">
+      <p class="font-bold uppercase tracking-wide text-sky-400">TRẠM Y TẾ PHƯỜNG BÌNH LỢI TRUNG</p>
+      <p class="mt-1">
+        Tài liệu hỗ trợ tra cứu nhanh phác đồ điều trị ARV theo Quyết định số 5968/QĐ-BYT của Bộ Y tế.
+      </p>
+    </footer>
+  </main>
+
+  <!-- Thông báo Toast nổi góc dưới -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 translate-y-4 rounded-xl border border-emerald-500/40 bg-slate-900/95 px-4 py-2.5 text-xs font-semibold text-emerald-300 opacity-0 shadow-xl backdrop-blur transition-all duration-200 sm:text-sm"
+  >
+    Đã sao chép!
+  </div>
+
+  <script>
+    // Dữ liệu các tình huống tra cứu nhanh chuẩn QĐ 5968/QĐ-BYT
+    const SCENARIOS = {
+      bac1: {
+        badge: "Ưu tiên hàng đầu • Người lớn & ≥ 30kg",
+        title: "Khởi trị ARV Bậc 1 (QĐ 5968/QĐ-BYT)",
+        copyText:
+          "Phác đồ ARV bậc 1 (QĐ 5968/QĐ-BYT): TDF (300mg) + 3TC (300mg) + DTG (50mg) — 1 viên phối hợp (TLD) x 1 lần/ngày. Uống DTG cách thuốc kháng acid chứa Al/Mg, sắt, canxi ít nhất 2 giờ trước hoặc 6 giờ sau.",
+        html: `
+          <div class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 p-3">
+            <p class="font-bold text-emerald-300">Phác đồ ưu tiên: TDF (300mg) + 3TC (300mg) + DTG (50mg)</p>
+            <p class="mt-1 text-slate-200">Liều dùng: <strong>1 viên phối hợp (TLD) x 1 lần/ngày</strong> (uống lúc đói hoặc no đều được).</p>
+            <p class="mt-1 text-xs text-amber-200"><strong>Lưu ý tương tác:</strong> Tránh uống cùng lúc với thuốc kháng acid chứa Al/Mg, sắt, canxi — uống DTG cách ít nhất <strong>2 giờ trước</strong> hoặc <strong>6 giờ sau</strong>.</p>
+          </div>
+          <div>
+            <p class="font-semibold text-white">Phác đồ thay thế:</p>
+            <ul class="mt-1 list-disc space-y-1 pl-5 text-slate-300">
+              <li><strong>TDF + 3TC + EFV 400mg:</strong> 1 viên/ngày, uống buổi tối trước khi ngủ lúc đói.</li>
+              <li><strong>ABC + 3TC + DTG:</strong> Nếu chống chỉ định TDF (suy thận eGFR &lt; 50 ml/phút hoặc loãng xương nặng).</li>
+              <li><strong>AZT + 3TC + DTG:</strong> Nếu chống chỉ định TDF và không sẵn có ABC.</li>
+            </ul>
+          </div>
+        `
+      },
+      lao: {
+        badge: "Tương tác Rifampicin • Chỉnh liều DTG",
+        title: "Đồng nhiễm Lao (TB/HIV) đang điều trị Rifampicin",
+        copyText:
+          "Phác đồ đồng nhiễm Lao có Rifampicin (QĐ 5968/QĐ-BYT): TDF + 3TC + DTG (50mg x 2 lần/ngày — tăng gấp đôi liều DTG mỗi 12 giờ trong suốt thời gian dùng Rifampicin và tiếp tục thêm 2 tuần sau khi ngừng Rifampicin). Thay thế: TDF + 3TC + EFV 600mg x 1 lần/ngày.",
+        html: `
+          <div class="rounded-lg border border-sky-500/30 bg-sky-500/10 p-3">
+            <p class="font-bold text-sky-300">Phác đồ ưu tiên: TDF + 3TC + DTG (50mg x 2 lần/ngày)</p>
+            <p class="mt-1 text-slate-200">Tăng gấp đôi liều <strong>DTG lên 50mg mỗi 12 giờ</strong> trong suốt thời gian dùng Rifampicin và tiếp tục thêm <strong>2 tuần sau khi ngừng Rifampicin</strong>.</p>
+          </div>
+          <ul class="list-disc space-y-1 pl-5 text-slate-300">
+            <li><strong class="text-white">Phác đồ thay thế:</strong> <strong>TDF + 3TC + EFV (600mg x 1 lần/ngày)</strong> — không cần chỉnh liều EFV.</li>
+            <li><strong class="text-white">Thời điểm khởi trị ARV:</strong> Bắt đầu ARV trong vòng <strong>2 tuần đầu</strong> sau khi khởi trị lao (với mọi mức CD4). Riêng <strong>lao màng não</strong> trì hoãn <strong>4–8 tuần</strong> để giảm nguy cơ IRIS nặng.</li>
+          </ul>
+        `
+      },
+      mang_thai: {
+        badge: "Dự phòng lây truyền mẹ - con (PMTCT)",
+        title: "Phụ nữ mang thai & Phụ nữ trong độ tuổi sinh đẻ",
+        copyText:
+          "Phác đồ ARV cho phụ nữ mang thai (QĐ 5968/QĐ-BYT): Khởi trị ngay không phụ thuộc tuổi thai và CD4. Ưu tiên: TDF + 3TC + DTG (50mg x 1 lần/ngày). Thay thế: TDF + 3TC + EFV (400mg hoặc 600mg).",
+        html: `
+          <div class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 p-3">
+            <p class="font-bold text-emerald-300">Phác đồ ưu tiên: TDF + 3TC + DTG (50mg x 1 lần/ngày)</p>
+            <p class="mt-1 text-slate-200">Khởi trị ngay cho tất cả phụ nữ mang thai nhiễm HIV <strong>không phụ thuộc tuổi thai và số lượng CD4</strong>.</p>
+          </div>
+          <ul class="list-disc space-y-1 pl-5 text-slate-300">
+            <li>QĐ 5968/QĐ-BYT khuyến cáo <strong>DTG</strong> là lựa chọn ưu tiên cho cả phụ nữ mang thai và phụ nữ trong độ tuổi sinh đẻ sau khi được tư vấn đầy đủ.</li>
+            <li><strong class="text-white">Phác đồ thay thế:</strong> <strong>TDF + 3TC + EFV (400mg hoặc 600mg)</strong>.</li>
+          </ul>
+        `
+      },
+      than_hbv: {
+        badge: "Chỉnh liều eGFR & Kiểm soát HBV",
+        title: "Suy thận (eGFR < 50 ml/phút) & Đồng nhiễm Viêm gan B",
+        copyText:
+          "Suy thận (eGFR < 50 ml/phút): Ngừng TDF, chuyển ABC + 3TC + DTG (chỉnh liều 3TC: eGFR 30-49 uống 150mg/ngày; eGFR 15-29 uống 150mg ngày đầu sau đó 100mg/ngày; eGFR 5-14 uống 150mg ngày đầu sau đó 50mg/ngày). Nếu đồng nhiễm HBV (HBsAg+), bắt buộc phối hợp thêm Entecavir chỉnh liều theo eGFR.",
+        html: `
+          <ul class="list-disc space-y-1.5 pl-5 text-slate-300">
+            <li><strong class="text-white">Suy thận (eGFR &lt; 50 ml/phút):</strong> Tránh dùng TDF; chuyển sang <strong class="text-sky-300">ABC + 3TC + DTG</strong> và chỉnh liều <strong>3TC</strong>:
+              <br />• <strong>eGFR 30–49:</strong> 3TC 150mg/ngày.
+              <br />• <strong>eGFR 15–29:</strong> 3TC 150mg ngày đầu, sau đó 100mg/ngày.
+              <br />• <strong>eGFR 5–14:</strong> 3TC 150mg ngày đầu, sau đó 50mg/ngày.
+            </li>
+            <li><strong class="text-white">Đồng nhiễm HIV/HBV (HBsAg+):</strong> Bắt buộc có cả <strong>TDF + 3TC (hoặc FTC)</strong>. Nếu suy thận nặng bắt buộc ngừng TDF sang <code>ABC + 3TC + DTG</code>, phải bổ sung <strong class="text-amber-300">Entecavir (chỉnh liều theo eGFR)</strong> để kiểm soát HBV, tránh bùng phát viêm gan B cấp.</li>
+          </ul>
+        `
+      },
+      bac2: {
+        badge: "Khi thất bại vi rút học Bậc 1",
+        title: "Điều trị ARV Bậc 2 (QĐ 5968/QĐ-BYT)",
+        copyText:
+          "Phác đồ ARV bậc 2 (QĐ 5968/QĐ-BYT): Nếu thất bại bậc 1 có DTG -> AZT + 3TC + LPV/r (400/100mg x 2 lần/ngày) hoặc ATV/r (300/100mg x 1 lần/ngày). Nếu thất bại bậc 1 có EFV -> Ưu tiên AZT + 3TC + DTG (50mg x 1 lần/ngày).",
+        html: `
+          <ul class="list-disc space-y-1.5 pl-5 text-slate-300">
+            <li><strong class="text-white">Thất bại bậc 1 có DTG (TDF + 3TC + DTG):</strong> Chuyển sang <strong class="text-amber-300">AZT + 3TC + LPV/r (400/100mg x 2 lần/ngày)</strong> hoặc <strong class="text-amber-300">ATV/r (300/100mg x 1 lần/ngày)</strong>. <em>(Nếu không dùng được AZT: giữ TDF + 3TC + LPV/r hoặc ATV/r).</em></li>
+            <li><strong class="text-white">Thất bại bậc 1 có NNRTI (TDF + 3TC + EFV):</strong> Chuyển sang <strong class="text-emerald-300">AZT + 3TC + DTG (50mg x 1 lần/ngày)</strong> (ưu tiên) hoặc AZT + 3TC + LPV/r (hoặc ATV/r).</li>
+            <li><strong class="text-white">Lưu ý PI/r:</strong> LPV/r và ATV/r uống <strong>cùng thức ăn</strong>; ATV/r tránh dùng chung với PPI liều cao.</li>
+          </ul>
+        `
+      },
+      bac3: {
+        badge: "Hội chẩn chuyên gia tuyến trên",
+        title: "Điều trị ARV Bậc 3 (Khi thất bại phác đồ bậc 2)",
+        copyText:
+          "Phác đồ ARV bậc 3 (QĐ 5968/QĐ-BYT): DRV/r (600/100mg x 2 lần/ngày) + DTG (50mg x 2 lần/ngày) + 1–2 NRTI còn nhạy cảm (theo xét nghiệm kiểu gen kháng thuốc). Bắt buộc hội chẩn Hội đồng chuyên môn.",
+        html: `
+          <div class="rounded-lg border border-rose-500/30 bg-rose-500/10 p-3">
+            <p class="font-bold text-rose-300">Phác đồ: DRV/r (600/100mg x 2 lần/ngày) + DTG (50mg x 2 lần/ngày) + 1–2 NRTI còn nhạy cảm</p>
+            <p class="mt-1 text-slate-200">Lựa chọn NRTI dựa trên kết quả <strong>xét nghiệm kiểu gen kháng thuốc HIV</strong>.</p>
+          </div>
+          <p class="text-slate-300"><strong>Yêu cầu bắt buộc:</strong> Hội chẩn Hội đồng chuyên môn / chuyên gia tuyến trên trước khi chỉ định và theo dõi sát tương tác thuốc.</p>
+        `
+      },
+      pep: {
+        badge: "Xử trí cấp cứu trong 72 giờ",
+        title: "Dự phòng sau phơi nhiễm (PEP) & Giai đoạn cửa sổ",
+        copyText:
+          "Phác đồ PEP ưu tiên người lớn (QĐ 5968/QĐ-BYT): TDF + 3TC + DTG (1 viên/ngày x 28 ngày). Khởi trị càng sớm càng tốt (tốt nhất trong 2–6 giờ đầu, không quá 72 giờ sau phơi nhiễm). Theo dõi HIV tại 0, 1 và 3 tháng.",
+        html: `
+          <div class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 p-3">
+            <p class="font-bold text-emerald-300">Phác đồ PEP ưu tiên: TDF + 3TC + DTG (1 viên/ngày x 28 ngày)</p>
+            <p class="mt-1 text-slate-200">Khởi trị càng sớm càng tốt, tốt nhất trong <strong>2–6 giờ đầu</strong> và <strong>không quá 72 giờ</strong> sau phơi nhiễm; uống liên tục đủ 28 ngày.</p>
+          </div>
+          <ul class="list-disc space-y-1 pl-5 text-slate-300">
+            <li><strong class="text-white">Xét nghiệm theo dõi PEP &amp; Giai đoạn cửa sổ:</strong> Làm xét nghiệm HIV tại thời điểm phơi nhiễm, sau <strong>1 tháng</strong> (test Ag/Ab thế hệ 4 sau 4–6 tuần) và khẳng định lại sau <strong>3 tháng (12 tuần)</strong>.</li>
+          </ul>
+        `
+      }
+    };
+
+    const scenarioBadge = document.getElementById("scenarioBadge");
+    const scenarioTitle = document.getElementById("scenarioTitle");
+    const scenarioContent = document.getElementById("scenarioContent");
+    const scenarioBtns = document.querySelectorAll(".scenario-btn");
+    const copyRegimenBtn = document.getElementById("copyRegimenBtn");
+    const copyRegimenText = document.getElementById("copyRegimenText");
+    const shareLinkBtn = document.getElementById("shareLinkBtn");
+    const shareLinkText = document.getElementById("shareLinkText");
+    const toast = document.getElementById("toast");
+
+    let activeKey = "bac1";
+    let toastTimer = null;
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.remove("opacity-0", "translate-y-4");
+      toast.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("opacity-100", "translate-y-0");
+        toast.classList.add("opacity-0", "translate-y-4");
+      }, 2200);
+    }
+
+    function copyTextFallback(text) {
+      try {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(textarea);
+        return ok;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    function renderScenario(key) {
+      const item = SCENARIOS[key];
+      if (!item) return;
+      activeKey = key;
+      scenarioBadge.textContent = item.badge;
+      scenarioTitle.textContent = item.title;
+      scenarioContent.innerHTML = item.html;
+
+      scenarioBtns.forEach((btn) => {
+        const isSelected = btn.dataset.key === key;
+        btn.classList.toggle("bg-sky-500", isSelected);
+        btn.classList.toggle("border-sky-400", isSelected);
+        btn.classList.toggle("text-slate-950", isSelected);
+        btn.classList.toggle("font-bold", isSelected);
+
+        btn.classList.toggle("bg-slate-800/80", !isSelected);
+        btn.classList.toggle("border-slate-700", !isSelected);
+        btn.classList.toggle("text-slate-200", !isSelected);
+        btn.classList.toggle("font-medium", !isSelected);
+      });
+    }
+
+    scenarioBtns.forEach((btn) => {
+      btn.addEventListener("click", () => renderScenario(btn.dataset.key));
+    });
+
+    copyRegimenBtn.addEventListener("click", () => {
+      const text = SCENARIOS[activeKey].copyText;
+      if (copyTextFallback(text)) {
+        copyRegimenText.textContent = "Đã sao chép!";
+        showToast("Đã sao chép phác đồ vào bộ nhớ tạm");
+        setTimeout(() => {
+          copyRegimenText.textContent = "Sao chép phác đồ";
+        }, 1800);
+      }
+    });
+
+    shareLinkBtn.addEventListener("click", () => {
+      const url = window.location.href;
+      if (copyTextFallback(url)) {
+        shareLinkText.textContent = "Đã copy link";
+        showToast("Đã sao chép liên kết trang!");
+        setTimeout(() => {
+          shareLinkText.textContent = "Chia sẻ link";
+        }, 1800);
+      }
+    });
+
+    // Thanh tìm kiếm / lọc từ khóa trực tiếp
+    const searchInput = document.getElementById("searchInput");
+    const clearSearchBtn = document.getElementById("clearSearchBtn");
+    const searchStatus = document.getElementById("searchStatus");
+    const cards = document.querySelectorAll(".searchable-card");
+
+    function normalizeText(str) {
+      return str
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[̀-ͯ]/g, "");
+    }
+
+    function filterCards() {
+      const rawQuery = searchInput.value.trim();
+      const query = normalizeText(rawQuery);
+      clearSearchBtn.classList.toggle("hidden", rawQuery.length === 0);
+
+      if (!query) {
+        cards.forEach((card) => card.classList.remove("hidden"));
+        searchStatus.classList.add("hidden");
+        return;
+      }
+
+      let visibleCount = 0;
+      cards.forEach((card) => {
+        const text = normalizeText(card.textContent);
+        const matched = text.includes(query);
+        card.classList.toggle("hidden", !matched);
+        if (matched) visibleCount++;
+      });
+
+      searchStatus.classList.remove("hidden");
+      searchStatus.textContent =
+        visibleCount > 0
+          ? `Tìm thấy ${visibleCount} mục phù hợp với từ khóa "${rawQuery}".`
+          : `Không tìm thấy mục nào khớp với "${rawQuery}". Hãy thử từ khóa khác (vd: DTG, TDF, Rifampicin, LPV/r, PEP).`;
+    }
+
+    searchInput.addEventListener("input", filterCards);
+    clearSearchBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      filterCards();
+      searchInput.focus();
+    });
+
+    // Khởi tạo mặc định
+    renderScenario("bac1");
+  </script>
+</body>
+</html>
