@@ -1,45 +1,23 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#126b9b"><meta name="description" content="Hệ thống tra cứu và hỗ trợ chuyên môn HIV/AIDS - Trạm Y tế phường Bình Lợi Trung">
-  <title>HIV Care Desk | Trạm Y tế phường Bình Lợi Trung</title>
-  <link rel="icon" href="assets/logo-tram-y-te.webp"><link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#126b98"><meta name="description" content="HIV Care Desk – hệ thống tra cứu hướng dẫn chuyên môn HIV/AIDS của Trạm Y tế phường Bình Lợi Trung.">
+<title>HIV Care Desk | Trạm Y tế phường Bình Lợi Trung</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <div class="brand"><img src="assets/logo-tram-y-te.webp" alt="Logo Trạm Y tế phường Bình Lợi Trung"><div><strong>TRẠM Y TẾ PHƯỜNG<br>BÌNH LỢI TRUNG</strong><span>HỆ THỐNG TRA CỨU CHUYÊN MÔN</span></div></div>
-      <div class="product-mark"><span class="product-icon">+</span><div><b>HIV CARE DESK</b><small>Clinical reference</small></div></div>
-      <div class="nav-label">DANH MỤC TRA CỨU</div>
-      <nav id="mainNav" aria-label="Danh mục chính">
-        <button class="nav-item active" data-view="overview"><span>⌂</span>Tổng quan</button>
-        <div class="nav-label">ĐIỀU TRỊ HIV</div>
-        <button class="nav-item" data-group="arv"><span>✚</span>Điều trị ARV</button>
-        <button class="nav-item" data-group="special"><span>◈</span>Tình huống đặc biệt</button>
-        <button class="nav-item" data-group="failure"><span>↗</span>Thất bại & chuyển phác đồ</button>
-        <div class="nav-label">DỰ PHÒNG & ĐỒNG NHIỄM</div>
-        <button class="nav-item" data-group="prevention"><span>⛨</span>PEP, PrEP & xét nghiệm</button>
-        <button class="nav-item" data-group="tb"><span>◎</span>Lao/HIV</button>
-        <button class="nav-item" data-group="coinfection"><span>＋</span>Bệnh đồng nhiễm</button>
-        <button class="nav-item" data-group="oi"><span>⌘</span>Nhiễm trùng cơ hội</button>
-        <div class="nav-label">CÔNG CỤ & TÀI LIỆU</div>
-        <button class="nav-item" data-view="medicines"><span>▤</span>Tra cứu thuốc</button>
-        <button class="nav-item" data-view="sources"><span>▧</span>Nguồn tài liệu</button>
-      </nav>
-      <div class="sidebar-foot"><span class="status-dot"></span>Phiên bản khởi tạo 1.0 <small>Dùng nội bộ chuyên môn</small></div>
-    </aside>
-    <main class="main-area">
-      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button><div class="breadcrumb">Trạm Y tế phường Bình Lợi Trung <span>/</span> <b id="crumb">Tổng quan</b></div><div class="top-actions"><span class="secure-label">● Tài liệu tham khảo chuyên môn</span><button class="round-btn" id="printBtn" title="In trang">⎙</button></div></header>
-      <section class="hero" id="hero"><div class="hero-copy"><div class="eyebrow">HỆ THỐNG HỖ TRỢ TRA CỨU CHUYÊN MÔN</div><h1>HIV Care Desk</h1><p>Tra cứu hướng dẫn điều trị, chăm sóc và dự phòng HIV/AIDS theo tình huống lâm sàng.</p><div class="hero-meta"><span>✚ Trạm Y tế phường Bình Lợi Trung</span><span>TP. Hồ Chí Minh</span></div></div><div class="hero-logo"><img src="assets/logo-tram-y-te.webp" alt="Logo Trạm Y tế phường Bình Lợi Trung"></div><div class="hero-orb"></div></section>
-      <section class="content-wrap">
-        <div class="notice" id="clinicalNotice"><span class="notice-icon">i</span><div><b>Lưu ý sử dụng</b><p>Đây là công cụ tra cứu hỗ trợ nhân viên y tế, không thay thế đánh giá lâm sàng, hội chẩn hoặc hướng dẫn chuyên môn hiện hành. Các nội dung liều dùng và quyết định điều trị phải được đối chiếu tài liệu gốc và phê duyệt trước khi áp dụng.</p></div></div>
-        <div class="search-panel"><div><label for="searchInput">Tìm nhanh theo tình huống, thuốc hoặc chủ đề</label><div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Ví dụ: phụ nữ mang thai, suy thận, thất bại điều trị, PEP..."><kbd>Enter</kbd></div></div><span class="search-hint">Tìm trong danh mục tra cứu</span></div>
-        <div id="pageContent"></div>
-      </section>
-      <footer><div class="footer-brand"><img src="assets/logo-tram-y-te.webp" alt=""><div><b>TRẠM Y TẾ PHƯỜNG BÌNH LỢI TRUNG</b><span>HIV CARE DESK · Hệ thống tra cứu chuyên môn</span></div></div><div class="footer-note">Tài liệu cần được rà soát, cập nhật và phê duyệt chuyên môn định kỳ.</div></footer>
-    </main>
-  </div>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="app.js"></script>
+<header class="topbar"><div class="brand"><img src="assets/logo-tram-y-te.png" alt="Logo Trạm Y tế phường Bình Lợi Trung"><div><div class="agency">TRẠM Y TẾ PHƯỜNG BÌNH LỢI TRUNG</div><div class="product">HIV CARE DESK</div><div class="tagline">Tra cứu và hỗ trợ chuyên môn HIV/AIDS</div></div></div><div class="header-right"><span class="version">BẢN THỬ NGHIỆM 1.1</span><button id="sourcesBtn" class="outline">Nguồn tài liệu</button></div></header>
+<section class="hero"><div><div class="eyebrow">CÔNG CỤ THAM KHẢO CHUYÊN MÔN</div><h1>Tra cứu theo <em>tình huống lâm sàng</em></h1><p>Tra phác đồ, tiêu chuẩn, theo dõi và các lưu ý chuyên môn từ hướng dẫn Bộ Y tế. Nội dung có dẫn nguồn để kiểm tra lại trước khi áp dụng.</p></div><div class="hero-mark">HIV<span>+</span></div></section>
+<main class="layout"><aside class="sidebar"><div class="side-title">DANH MỤC</div><button class="nav active" data-filter="all">⌂ <span>Tổng quan</span></button><button class="nav" data-filter="arv">✚ <span>Điều trị ARV</span></button><button class="nav" data-filter="special">◈ <span>Tình huống đặc biệt</span></button><button class="nav" data-filter="prevention">盾 <span>Dự phòng HIV</span></button><button class="nav" data-filter="tb">◉ <span>Lao/HIV</span></button><button class="nav" data-filter="coinfection">＋ <span>Bệnh đồng nhiễm</span></button><div class="side-note"><b>Lưu ý sử dụng</b><p>Công cụ tra cứu hỗ trợ. Không thay thế đánh giá lâm sàng, hội chẩn hoặc văn bản chuyên môn đang có hiệu lực.</p></div></aside>
+<section class="content"><div class="search-row"><div class="searchbox"><span>⌕</span><input id="search" placeholder="Tìm tình huống, thuốc, phác đồ, từ khóa…" autocomplete="off"><kbd>Ctrl K</kbd></div><select id="sort"><option value="all">Tất cả nhóm</option><option value="arv">Điều trị ARV</option><option value="special">Tình huống đặc biệt</option><option value="prevention">Dự phòng HIV</option><option value="tb">Lao/HIV</option><option value="coinfection">Bệnh đồng nhiễm</option></select></div>
+<div class="notice"><b>Phạm vi phiên bản:</b> Dữ liệu nền được trích từ Quyết định 5968/QĐ-BYT ngày 31/12/2021 và Quyết định 4067/QĐ-BYT ngày 24/08/2021. Những mục chưa có nội dung đủ căn cứ được đánh dấu rõ, không tự suy diễn phác đồ.</div>
+<div class="section-head"><div><div class="eyebrow">THƯ VIỆN TÌNH HUỐNG</div><h2 id="sectionTitle">Tra cứu chuyên môn</h2></div><span id="count" class="count"></span></div>
+<div id="cards" class="cards"></div>
+<div id="detail" class="detail hidden"></div>
+<section class="sources-panel" id="sourcesPanel"><div class="eyebrow">TÀI LIỆU GỐC</div><h2>Nguồn hướng dẫn chuyên môn</h2><div class="source-grid"><article><b>Quyết định 5968/QĐ-BYT</b><p>Ngày 31/12/2021 – Hướng dẫn Điều trị và chăm sóc HIV/AIDS.</p><a href="references/5968-QD-BYT-2021.pdf" target="_blank">Mở PDF tài liệu gốc ↗</a></article><article><b>Quyết định 4067/QĐ-BYT</b><p>Ngày 24/08/2021 – Hướng dẫn phát hiện tích cực bệnh lao và điều trị lao tiềm ẩn ở người nhiễm HIV.</p><a href="references/4067-QD-BYT-2021.doc" target="_blank">Mở DOC tài liệu gốc ↗</a></article></div><p class="source-foot">Cần rà soát hiệu lực và văn bản cập nhật trước khi áp dụng. Số trang trong thẻ tra cứu là số trang của tài liệu PDF/DOC gốc.</p></section>
+</section></main>
+<footer><div class="footer-brand">TRẠM Y TẾ PHƯỜNG BÌNH LỢI TRUNG · HIV CARE DESK</div><div>Công cụ tham khảo nội bộ · Không nhập hoặc lưu thông tin định danh người bệnh</div></footer>
+<div id="modal" class="modal hidden"><div class="modal-box"><button class="close" id="closeModal">×</button><h2>Nguồn tài liệu & nguyên tắc sử dụng</h2><p><b>5968/QĐ-BYT (31/12/2021):</b> hướng dẫn điều trị và chăm sóc HIV/AIDS, gồm ARV, PEP, PrEP, thai kỳ, thất bại điều trị, bệnh đồng nhiễm.</p><p><b>4067/QĐ-BYT (24/08/2021):</b> phát hiện tích cực bệnh lao và điều trị lao tiềm ẩn ở người nhiễm HIV.</p><p>Website chỉ trình bày các nội dung đã trích xuất được. Các nội dung chưa đủ căn cứ hoặc cần đối chiếu bảng/phụ lục được ghi chú, không dùng làm căn cứ kê đơn độc lập.</p><button id="modalOk" class="primary">Đã hiểu</button></div></div>
+<script src="app.js"></script>
 </body></html>
