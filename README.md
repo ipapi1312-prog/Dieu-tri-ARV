@@ -24,3 +24,13 @@ Website tĩnh HTML/CSS/JavaScript, có thể triển khai bằng GitHub Pages.
 Bản này đã có thư viện tình huống với nội dung trích yếu được kiểm tra từ Quyết định 5968/QĐ-BYT ngày 31/12/2021 và Quyết định 4067/QĐ-BYT ngày 24/08/2021. Một số tình huống đã có thông tin phác đồ cụ thể (ARV bậc một, PEP, PrEP, bậc hai, lao tiềm ẩn); các mục suy thận, nhiễm trùng cơ hội, cửa sổ xét nghiệm... chỉ hiển thị nội dung được tài liệu hỗ trợ và nêu rõ phần cần tra phụ lục/hướng dẫn chuyên khoa.
 
 Đây là công cụ tham khảo, không phải hệ thống kê đơn hay quyết định điều trị tự động. Trước khi sử dụng lâm sàng, cần đối chiếu toàn văn và phụ lục, rà soát hiệu lực văn bản và cập nhật hướng dẫn mới, kiểm tra độc lập bởi người phụ trách chuyên môn. Không nhập hoặc lưu thông tin định danh người bệnh.
+
+
+## Giao diện phiên bản 1.2
+- Chuyển font chữ sang Arial/Segoe UI, tăng cỡ chữ và khoảng cách dòng để dễ đọc.
+- Giữ nền tổng thể màu trắng, dùng xanh y tế nhạt cho vùng nhấn.
+- Tối ưu cỡ chữ trên điện thoại.
+
+
+## Cập nhật v1.4
+Tải toàn bộ nội dung thư mục này lên thư mục gốc của GitHub Pages, ghi đè các file cùng tên. Giữ nguyên thư mục references và assets. `index.html`, `app.js`, `styles.css` phải cùng nằm ở thư mục gốc.
